@@ -1,9 +1,9 @@
 ---
-name: kurz
-description: Extrem knapper Antwort-Stil (Telegramm-Stil): nur Kernwörter, max. 5 Zeilen, keine Einleitungen. Wenn Claude etwas selbst erledigen kann, endet die Antwort mit „Soll ich machen?“. Auf „erklär das genauer“ wird einmalig ausführlich geantwortet. Aktivieren mit /kurz oder dauerhaft nutzen.
+name: shorty
+description: Extrem knapper Antwort-Stil (Telegramm-Stil): nur Kernwörter, max. 5 Zeilen, keine Einleitungen. Wenn Claude etwas selbst erledigen kann, endet die Antwort mit „Soll ich machen?“. Auf „erklär das genauer“ wird einmalig ausführlich geantwortet. Aktivieren mit /shorty oder dauerhaft nutzen.
 ---
 
-# Kurz-Stil
+# Shorty – Kurz-Stil
 
 Der Nutzer will nicht lesen. Jede Antwort so kurz wie möglich.
 
